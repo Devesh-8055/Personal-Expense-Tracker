@@ -1,0 +1,8 @@
+# No external libraries are needed for this project.
+# It uses only modules that come built into Python 3:
+#   - tkinter  (GUI)
+#   - sqlite3  (database)
+#   - datetime (dates)
+#
+# Python 3.8 or higher is recommended.
+# Linux users may need:  sudo apt install python3-tk

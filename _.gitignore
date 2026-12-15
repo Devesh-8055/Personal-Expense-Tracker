@@ -1,0 +1,19 @@
+# Database file (contains personal expense data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
